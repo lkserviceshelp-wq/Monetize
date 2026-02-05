@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Facebook Monetization Guidance</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  padding: 20px;
+}
+.container {
+  max-width: 550px;
+  margin: auto;
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+h2 {
+  text-align: center;
+  color: #1877f2;
+}
+.lang-switch {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.lang-switch button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #1877f2;
+  background: #fff;
+  color: #1877f2;
+}
+.lang-switch button.active {
+  background: #1877f2;
+  color: #fff;
+}
+.section {
+  margin-top: 18px;
+}
+.section p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #333;
+}
+.details p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+input[type="file"] {
+  width: 100%;
+  margin-top: 12px;
+}
+button.submit-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button.submit-btn:hover {
+  background: #0f5bd8;
+}
+.notice {
+  font-size: 13px;
+  color: #666;
+  margin-top: 10px;
+  text-align: center;
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="lang-switch">
+    <button onclick="switchLang('en')" id="btn-en" class="active">English</button>
+    <button onclick="switchLang('si')" id="btn-si">සිංහල</button>
+    <button onclick="switchLang('ta')" id="btn-ta">தமிழ்</button>
+  </div>
+
+  <div class="section lang" id="en">
+    <h2>📘 Facebook Monetization Guidance</h2>
+    <p>This guidance is designed for creators who want to <strong>enable Facebook monetization correctly and safely</strong>. You will receive step-by-step support to avoid policy mistakes, delays, and monetization rejection.</p>
+    <p>
+      ✅ Eligibility checking<br>
+      ✅ Monetization setup support<br>
+      ✅ Reels & In-Stream Ads guidance<br>
+      ✅ Policy & restriction prevention<br>
+      ✅ Practical earning strategies<br>
+      ✅ Personal support (not automated)
+    </p>
+
+    <div class="details">
+      <p><strong>Bank:</strong> Bank of Ceylon</p>
+      <p><strong>Account No:</strong> 72049748</p>
+      <p><strong>Name:</strong> Mohanapriya</p>
+      <p><strong>Branch:</strong> Ragala</p>
+      <p><strong>Amount:</strong> LKR 5,000</p>
+    </div>
+
+    <label><strong>Upload Payment Slip</strong></label>
+    <input type="file" id="slip-en" accept="image/*" required>
+    <button class="submit-btn" onclick="submitSlip('en')">Submit for Verification</button>
+    <p class="notice" id="notice-en">Verifying payment… You will be contacted shortly.</p>
+  </div>
+
+  <div class="section lang" id="si" style="display:none;">
+    <h2>📘 Facebook Monetization මඟපෙන්වීම</h2>
+    <p>මෙම මඟපෙන්වීම Facebook Monetization නිවැරදිව සහ ආරක්ෂිතව සක්‍රීය කිරීමට බලාපොරොත්තු වන නිර්මාණකරුවන් සඳහාම සකස් කර ඇත. ප්‍රතිපත්තිමය ගැටළු සහ ප්‍රමාදයන් මඟහරවා ගැනීමට අවශ්‍ය පියවරෙන් පියවර සහාය ඔබට හිමිවේ.</p>
+    <p>
+      ✅ සුදුසුකම් පරීක්ෂාව<br>
+      ✅ Monetization සැකසුම් සඳහා සහාය<br>
+      ✅ Reels & In-Stream Ads මඟපෙන්වීම<br>
+      ✅ නීති රීති සහ සීමා කිරීම්වලින් වැළකීම<br>
+      ✅ ප්‍රායෝගික ආදායම් උපාය මාර්ග<br>
+      ✅ පෞද්ගලික සහාය (ස්වයංක්‍රීය නොවේ)
+    </p>
+
+    <div class="details">
+      <p><strong>බැංකුව:</strong> Bank of Ceylon</p>
+      <p><strong>ගිණුම් අංකය:</strong> 72049748</p>
+      <p><strong>ගිණුම් හිමියා:</strong> Mohanapriya</p>
+      <p><strong>ශාඛාව:</strong> Ragala</p>
+      <p><strong>මුදල:</strong> රු. 5,000/-</p>
+    </div>
+
+    <label><strong>ගෙවීම් රිසිට්පත ඇතුළත් කරන්න</strong></label>
+    <input type="file" id="slip-si" accept="image/*" required>
+    <button class="submit-btn" onclick="submitSlip('si')">තහවුරු කිරීම සඳහා ඉදිරිපත් කරන්න</button>
+    <p class="notice" id="notice-si">ගෙවීම් තහවුරු කරමින් පවතී... ඉක්මනින් ඔබව සම්බන්ධ කර ගනු ඇත.</p>
+  </div>
+
+  <div class="section lang" id="ta" style="display:none;">
+    <h2>📘 Facebook Monetization வழிகாட்டி</h2>
+    <p>இந்த வழிகாட்டி Facebook Monetization-ஐ சரியாகவும் பாதுகாப்பாகவும் செயல்படுத்த விரும்பும் படைப்பாளர்களுக்காக (Creators) வடிவமைக்கப்பட்டுள்ளது. கொள்கை மீறல்கள் மற்றும் தாமதங்களைத் தவிர்க்க உங்களுக்கு படிப்படியான வழிகாட்டல்கள் வழங்கப்படும்.</p>
+    <p>
+      ✅ தகுதி சரிபார்ப்பு<br>
+      ✅ Monetization அமைப்பு உதவி<br>
+      ✅ Reels & In-Stream Ads வழிகாட்டல்<br>
+      ✅ கொள்கை மற்றும் கட்டுப்பாடுகள் தவிர்ப்பு<br>
+      ✅ நடைமுறை வருமான யுக்திகள்<br>
+      ✅ தனிப்பட்ட நேரடி உதவி (தானியங்கி அல்ல)
+    </p>
+
+    <div class="details">
+      <p><strong>வங்கி:</strong> Bank of Ceylon</p>
+      <p><strong>கணக்கு எண்:</strong> 72049748</p>
+      <p><strong>பெயர்:</strong> Mohanapriya</p>
+      <p><strong>கிளை:</strong> Ragala</p>
+      <p><strong>தொகை:</strong> 5,000 LKR</p>
+    </div>
+
+    <label><strong>பணம் செலுத்திய ரசீதை பதிவேற்றவும்</strong></label>
+    <input type="file" id="slip-ta" accept="image/*" required>
+    <button class="submit-btn" onclick="submitSlip('ta')">உறுதிப்படுத்த சமர்ப்பிக்கவும்</button>
+    <p class="notice" id="notice-ta">கட்டணம் சரிபார்க்கப்படுகிறது… விரைவில் உங்களைத் தொடர்புகொள்வோம்.</p>
+  </div>
+
+</div>
+
+<script>
+function switchLang(lang) {
+  const langs = ['en', 'si', 'ta'];
+  langs.forEach(l => {
+    document.getElementById(l).style.display = (l === lang) ? 'block' : 'none';
+    document.getElementById('btn-' + l).classList.toggle('active', l === lang);
+  });
+}
+
+function submitSlip(lang) {
+  const slip = document.getElementById('slip-' + lang);
+  const notice = document.getElementById('notice-' + lang);
+
+  if (!slip.value) {
+    const alertMsgs = {
+      en: "Please upload your payment slip.",
+      si: "කරුණාකර ඔබගේ ගෙවීම් රිසිට්පත ඇතුළත් කරන්න.",
+      ta: "தயவுசெய்து உங்கள் கட்டண ரசீதை பதிவேற்றவும்."
+    };
+    alert(alertMsgs[lang]);
+    return;
+  }
+
+  notice.style.display = "block";
+
+  const messages = {
+    en: "✉️ Hello,\n\nI have completed the payment for Facebook Monetization Guidance (LKR 5,000).\nPlease find my payment slip attached.\n\nThank you.",
+    si: "✉️ ආයුබෝවන්,\n\nමම Facebook Monetization මඟපෙන්වීම සඳහා ගෙවීම (රු. 5,000) සම්පූර්ණ කළෙමි.\nමගේ ගෙවීම් රිසිට්පත මෙහි අමුණා ඇත.\n\nස්තූතියි!",
+    ta: "✉️ வணக்கம்,\n\nFacebook Monetization வழிகாட்டிக்காக நான் (5,000 LKR) பணம் செலுத்திவிட்டேன்.\nஎனது ரசீது இதனுடன் இணைக்கப்பட்டுள்ளது.\n\nநன்றி!"
+  };
+
+  const whatsapp = "94771190395";
+  const link = "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(messages[lang]);
+
+  setTimeout(() => {
+    window.location.href = link;
+  }, 2000);
+}
+</script>
+
+</body>
+</html>
+
